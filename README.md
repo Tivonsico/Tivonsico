@@ -15,7 +15,7 @@
 | [法智通 · Lawcases RAG Agent](https://github.com/Tivonsico/lawcases-rag-agent) | 法律案例检索与问答，探索混合检索、Agentic RAG 和证据校验。 |
 | [商城后端](https://github.com/Tivonsico/shop-backend) | Java 后端学习项目。 |
 
-另外，我正在与两位学长合作开发 **[SuperClaw](https://github.com/Tivonsico/hnu-super-agent)**，欢迎来看看，也欢迎交流。
+另外，我正在与两位学长合作开发 **[SuperDot](https://github.com/Tivonsico/hnu-super-agent)**，一个可以自动获取聊天软件消息并执行任务的Agent，欢迎来看看，也欢迎交流。
 
 ## Learning Journey
 
